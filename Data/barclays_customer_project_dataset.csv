@@ -1,0 +1,201 @@
+customer_id,call_date,interaction_type,resolution_status,repeat_contact,call_duration,hold_duration,after_call_work_duration,resolution_time_days,customer_satisfaction
+C041,04/01/2024,complaint,resolved - upheld (fpoc),No,1146 sec,178,226,1,9
+C027,08/01/2024,concern,,yes,895,348,152,,
+C023,20/01/2024,concern,na,No,805,80,292,,
+C005,02/01/2024,query,,no,236,97,152,,2
+C039,21/01/2024,complaint,Resolved - Not Upheld (FPOC),Y,582,570,122,1,
+C021,13/01/2024,Concern,na,NO,465,335,265,,
+C036,18/01/2024,concern,na,Y,771,224,80,0,7
+C039,03/01/2024,concern,na,YES,1163,23,68,,
+C028,06/01/2024,Concern,na,YES,1055,365,269,,3
+C024,25/01/2024,complaint,Pending,Yes,693,500,19,4,2
+C006,24/01/2024,concern,na,yes,292,243,291,,4
+C046,10/01/2024,concern,N/A,N,277,126 seconds,125,,
+C046,21/01/2024,complaint,PENDING,NO,175,131,131,3,4
+C031,26/01/2024,concern,N/A,NO,897,420,249,,
+C047,11/01/2024,complaint,Resolved - Not Upheld (FPOC),yes,894,187,152,1,2
+C004,21/01/2024,query,,yes,862,497,256,,5
+C030,10/01/2024,concern,na,N,347,97,161,,
+C004,19/01/2024,concern,,Yes,1070,164,105,,10
+C016,19/01/2024,Query,na,NO,564,209,170,,
+C049,30/01/2024,Complaint,Pending,No,180,137,119,4,3
+C029,27/01/2024,query,na,Yes,1165,613,63,,5
+C019,20/01/2024,complaint,pending,YES,1065,1000,138,2,
+C022,25/01/2024,complaint,pending,N,1159 sec,875,297,3,3
+C028,05/01/2024,complaint,PENDING,Yes,762,215,137,5,4
+C011,26/01/2024,complaints,pending,NO,873,821,137,2 days,4
+C030,12/01/2024,concern,,Yes,425,204,178,,9
+C022,31/01/2024,complaint,resolved - upheld (fpoc),YES,108,13,232,1,
+C037,07/01/2024,Concern,na,no,775,441,45,,
+C020,17/01/2024,concern,na,YES,1165,260,108,,5
+C026,18/01/2024,complaint,PENDING,NO,982,452,236,3,10
+C022,03/01/2024,complaint,resolved - upheld (fpoc),yes,80,5,135,1,10
+C013,23/01/2024,query,,Yes,248,199,227,,2
+C030,05/01/2024,concern,na,NO,936,627,268,,8
+C017,25/01/2024,complaint,PENDING,N,519,281,235,4,
+C010,08/01/2024,concern,,Y,864,338,287,,1
+C049,19/01/2024,concern,N/A,Y,888,551,289,,7
+C022,22/01/2024,query,N/A,yes,1123,55,211,,3
+C004,09/01/2024,concern,N/A,Y,599,431,139,,4
+C042,03/01/2024,Querys,,no,71,19,132,,6
+C011,20/01/2024,query,,YES,251,148,23,,4
+C005,19/01/2024,query,na,YES,277,21,187,,
+C027,27/01/2024,concern,na,N,343,222,100,,8
+C030,14/01/2024,query,,No,601,461,134,,6
+C012,16/01/2024,complaint,RESOLVED - UPHELD (FPOC),YES,1168,20,274,1,8
+C042,23/01/2024,concerns,N/A,no,858,708,134,,9
+C022,12/01/2024,query,,No,424,161,71,,5
+C047,19/01/2024,query,,YES,495,184,101,,
+C019,23/01/2024,complaint,Resolved - Upheld (FPOC),Yes,612,480,255,1,2
+C026,16/01/2024,complaint,resolved - upheld (fpoc),yes,1182,622,53,1,4
+C050,17/01/2024,concern,na,Y,655,582,40,,
+C043,03/01/2024,complaint,resolved - upheld (fpoc),Yes,866,461,250,1,4
+C017,26/01/2024,query,,Y,265,115,86,,
+C048,27/01/2024,query,N/A,YES,854,278,266,,10
+C017,01/01/2024,complaint,PENDING,Yes,581,41,99,4,8
+C006,16/01/2024,concern,,yes,705,421,263,,6
+C017,11/01/2024,complaint,Pending,Yes,1141,946,221,5,
+C036,05/01/2024,concern,,Yes,520,162,169,,8
+C008,21/01/2024,complaint,Pending,YES,880,854,257,3,3
+C005,09/01/2024,concern,N/A,Yes,609,305,260,,7
+C030,30/01/2024,concern,,Y,508 sec,438,220,,3
+C032,31/01/2024,complaint,RESOLVED - UPHELD (FPOC),No,931,102 seconds,279,1,2
+C031,26/01/2024,concern,na,No,702,690,283,,1
+C040,03/01/2024,complaint,resolved - upheld (fpoc),No,918,100,61,1 days,5
+C023,12/01/2024,concern,na,yes,378,89,50,,4
+C030,21/01/2024,concern,N/A,YES,1149,323,47,,5
+C030,28/01/2024,concern,N/A,No,515,390,193,,5
+C001,19/01/2024,query,na,N,616,235,190,,3
+C041,04/01/2024,query,N/A,Yes,777,749,77,,
+C035,29/01/2024,concern,,YES,1016,990,161,,
+C015,28/01/2024,query,na,NO,214 sec,202,212,,10
+C025,27/01/2024,query,,N,81,79,297,,5
+C042,14/01/2024,complaint,RESOLVED - UPHELD (FPOC),N,267,49,130,1,9
+C027,19/01/2024,query,na,No,1032 sec,835,153,,2
+C044,12/01/2024,query,,Y,595,194,72,,1
+C004,26/01/2024,concern,na,no,170,141,116,,10
+C001,09/01/2024,complaint,PENDING,yes,255 sec,13,77,3 days,
+C009,24/01/2024,concern,N/A,N,771,525,65,,9
+C020,15/01/2024,query,N/A,Y,903,702,65,,2
+C009,09/01/2024,query,N/A,Y,1116,603,242,,9
+C047,28/01/2024,complaint,Resolved - Not Upheld (FPOC),NO,958,408,222,1,8
+C005,03/01/2024,Complaint,pending,NO,296,284,40,4,7
+C047,02/01/2024,concern,na,no,346,336,256,,10
+C015,26/01/2024,concern,na,Yes,577,29,102,,
+C010,19/01/2024,query,na,Yes,217,191,281,,10
+C039,03/01/2024,complaint,Resolved - Upheld (FPOC),No,587,453,227,1,
+C028,04/01/2024,concern,na,YES,123,28,212,,5
+C019,11/01/2024,Complaint,resolved - upheld (fpoc),yes,808,545,127,1,1
+C028,01/01/2024,concern,na,Y,858,726,223,,8
+C045,30/01/2024,Concern,,Y,850,536,50,,
+C033,21/01/2024,complaint,PENDING,NO,749,744,85,3,2
+C012,31/01/2024,query,na,N,1186,661,171,,
+C004,12/01/2024,Query,,Yes,785,293,49,,10
+C036,31/01/2024,query,na,no,688,619,253,,2
+C033,21/01/2024,Complaint,Resolved - Not Upheld (FPOC),yes,775,381,154,1,6
+C005,11/01/2024,complaint,RESOLVED - UPHELD (FPOC),yes,712,83,82,1,
+C046,31/01/2024,complaint,PENDING,NO,291,269,57,0,6
+C050,16/01/2024,complaint,Resolved - Upheld (FPOC),YES,237,129,286,0,3
+C039,13/01/2024,complaint,PENDING,yes,926,44,220,5,4
+C035,08/01/2024,concern,,NO,1198,902,246,,
+C013,26/01/2024,query,na,N,790,567,62,,
+C029,29/01/2024,query,,N,745,27,222,,1
+C021,30/01/2024,complaint,PENDING,yes,311,19,156,3,2
+C002,09/01/2024,complaint,pending,Y,257,147 seconds,131,5,
+C032,20/01/2024,Query,,yes,626,439,10,,
+C024,03/01/2024,query,na,Yes,829,481,32,,6
+C016,24/01/2024,query,na,NO,303,22,190,,8
+C041,06/01/2024,Complaint,Resolved - Not Upheld (FPOC),Yes,630,206,32,1,9
+C031,09/01/2024,complaint,RESOLVED - UPHELD (FPOC),Yes,709,279,73,1,6
+C012,16/01/2024,query,na,YES,199,186,227,,
+C006,11/01/2024,query,na,Y,371,353 seconds,237,,5
+C041,26/01/2024,Complaint,RESOLVED - UPHELD (FPOC),yes,93 sec,18,234,1,10
+C003,20/01/2024,complaint,RESOLVED - UPHELD (FPOC),N,187,146,80,1,
+C048,06/01/2024,concern,,YES,563,456,119,,
+C005,15/01/2024,complaint,Resolved - Upheld (FPOC),NO,741,726,43,1,3
+C024,17/01/2024,complaint,resolved - upheld (fpoc),no,1041,53,194,1,2
+C005,10/01/2024,concern,na,Y,868,843,47,,3
+C050,18/01/2024,query,,Y,1059,113,73,,
+C034,29/01/2024,concern,na,YES,286,155,283,,
+C040,24/01/2024,query,,Yes,196,11,145,,9
+C019,21/01/2024,concern,na,Y,639,464,47,,
+C010,11/01/2024,query,N/A,Y,297,189,273,,
+C007,02/01/2024,concern,N/A,no,357,167,170,,8
+C002,03/01/2024,concern,,NO,129,12,154,,2
+C028,05/01/2024,concern,N/A,Yes,850,52,297,,5
+C040,22/01/2024,query,N/A,NO,724,571,197,,
+C009,23/01/2024,concern,,yes,701,627,173,,
+C033,18/01/2024,concern,,NO,708,689,66,,1
+C039,16/01/2024,concern,na,no,135,122,97,,4
+C003,19/01/2024,querys,N/A,Y,340,211,114,,1
+C046,05/01/2024,query,na,N,1106,771,170,,5
+C040,16/01/2024,complaint,RESOLVED - UPHELD (FPOC),no,639,295,116,1,5
+C019,04/01/2024,query,N/A,NO,329,148,31,,
+C031,07/01/2024,complaint,Pending,YES,311,55,132,3,8
+C007,22/01/2024,Complaint,resolved - upheld (fpoc),Y,1004,488,112,1,10
+C015,18/01/2024,query,,Y,390,18,213,,
+C003,01/01/2024,concern,N/A,YES,960,656,288,,
+C008,11/01/2024,complaint,pending,yes,58,47,182,3,7
+C033,11/01/2024,complaint,resolved - upheld (fpoc),N,692,254,13,1,
+C047,19/01/2024,complaint,resolved - upheld (fpoc),Yes,272,238,167,1,2
+C041,30/01/2024,concern,,N,343,232,201,,4
+C049,08/01/2024,query,,N,1111,740,49,,
+C035,05/01/2024,complaint,Resolved - Upheld (FPOC),no,1031,186,271,1,9
+C030,22/01/2024,concern,,no,179,11,226,,
+C031,02/01/2024,concern,na,Y,796,391,239,,9
+C009,21/01/2024,concern,N/A,yes,486,427,11,,7
+C015,08/01/2024,concern,na,No,95,84,224,,
+C039,02/01/2024,concern,,no,120,51,234,,5
+C015,27/01/2024,query,na,NO,515,309,83,,10
+C048,30/01/2024,complaint,Resolved - Not Upheld (FPOC),Yes,735,658,205,1,9
+C031,08/01/2024,complaint,PENDING,N,148,143,221,3,
+C006,30/01/2024,concern,na,no,135,68,203,,9
+C014,16/01/2024,complaint,Resolved - Upheld (FPOC),no,419,379,70,1,7
+C016,18/01/2024,concern,na,NO,661,267,194,,6
+C014,12/01/2024,concern,,yes,63,33,293,,
+C025,19/01/2024,complaint,pending,NO,557,500,261,4,9
+C042,31/01/2024,complaint,Resolved - Upheld (FPOC),Yes,43,26,80,1 days,6
+C004,20/01/2024,query,N/A,N,62,0 seconds,282,,1
+C033,27/01/2024,query,,No,227,134,86,,2
+C024,31/01/2024,concern,na,no,644,82,26,,
+C011,03/01/2024,concern,N/A,No,1111,87,127,,
+C005,22/01/2024,concern,,yes,674,16,116,,
+C011,19/01/2024,complaint,pending,NO,816,773,81,2,
+C028,08/01/2024,complaint,Pending,Y,698,30,149,3,10
+C043,13/01/2024,complaint,resolved - upheld (fpoc),No,198,68,88,1,2
+C001,31/01/2024,concern,,yes,208,47,230,,2
+C039,20/01/2024,concerns,N/A,Y,203,185,296,,3
+C018,10/01/2024,concern,N/A,YES,892,306,257,,10
+C013,15/01/2024,complaints,Resolved - Not Upheld (FPOC),NO,808,337,235,1,
+C021,20/01/2024,query,N/A,NO,626,502,134,,4
+C038,18/01/2024,complaint,pending,N,459,224,159,5,
+C017,22/01/2024,complaint,Resolved - Upheld (FPOC),N,1011,596,215,1,
+C024,23/01/2024,query,,no,757,170,32,,
+C028,04/01/2024,Complaint,pending,no,942,383,210,3 days,
+C027,30/01/2024,complaint,resolved - upheld (fpoc),NO,668,351,243,1,8
+C021,03/01/2024,Concern,,NO,253,173,94,,
+C028,31/01/2024,concern,,yes,915,405,24,,
+C014,07/01/2024,concern,,No,1129,382,197,,6
+C039,13/01/2024,query,N/A,N,383,344,162,,
+C008,06/01/2024,concern,N/A,yes,815,433,105,,
+C011,16/01/2024,concern,N/A,Yes,765,9,258,,8
+C027,23/01/2024,concern,,no,628,33,150,,8
+C036,17/01/2024,complaint,Pending,NO,1140,85,235,2,
+C003,15/01/2024,concern,N/A,No,515,214,189,,4
+C004,19/01/2024,concern,,NO,629,296,146,,
+C049,26/01/2024,concern,na,yes,301,127,84,,10
+C041,09/01/2024,query,na,No,855,527,152,,2
+C047,15/01/2024,query,,Y,476,219,118,,
+C032,26/01/2024,concern,,No,971,16,73,,3
+C042,10/01/2024,complaint,Resolved - Upheld (FPOC),NO,542,84,200,1,4
+C028,21/01/2024,complaints,Resolved - Not Upheld (FPOC),No,301,115 seconds,275,1,7
+C045,05/01/2024,Concern,na,No,241,80,198,,
+C044,05/01/2024,complaints,pending,yes,931,359,119,5,
+C007,05/01/2024,complaint,Resolved - Not Upheld (FPOC),NO,316,126,151,1,
+C045,01/01/2024,query,na,no,832,302,37,,
+C041,20/01/2024,complaint,RESOLVED - UPHELD (FPOC),NO,300,198,225,1,1
+C038,03/01/2024,complaints,Resolved - Upheld (FPOC),Y,1067,586,266,1,3
+C018,03/01/2024,Concern,,NO,830,600,43,,
+C028,04/01/2024,concern,na,yes,274,6,80,,5
+C011,12/01/2024,complaint,pending,No,90,42,229,2,
+C037,06/01/2024,concern,na,No,497 sec,379,270,0 days,3
